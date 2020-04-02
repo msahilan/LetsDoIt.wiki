@@ -13,6 +13,7 @@ Docker ps
 Docker ps -a
 
 // Start at Detach Mode 
+
 docker run --publish 8000:8080 --detach --name letsdoit letsdoit
 docker run -p 8000:8080 -d --name letsdoit letsdoi 
 
