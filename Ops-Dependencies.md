@@ -1,0 +1,21 @@
+### 
+
+- Java 8 (JDK)
+- Python 2.7
+- Python 3.x
+- Ansible
+- Terraform 11.7+
+- Docker (+Edge)
+- iTerm
+- zsh
+- Brew
+- kubectl
+- kubens
+- JQ
+- gradle
+- mvn
+- Sublime
+- gcloud (google SDK)
+- xcode commandline tools
+- git
+- pritunl client
