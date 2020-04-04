@@ -19,3 +19,5 @@
 - xcode commandline tools
 - git
 - pritunl client
+-aws cli
+-intellij 
